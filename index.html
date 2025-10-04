@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Tickets</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>// КИБЕР-ТУРНИРЫ</h1>
+        </header>
+        <div id="loader" class="loader">ЗАГРУЗКА ДАННЫХ...</div>
+        <div id="tournaments-container">
+            <!-- Карточки турниров будут вставлены сюда с помощью JS -->
+        </div>
+    </div>
+
+    <!-- Модальное окно выбора набора -->
+    <div id="package-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h2 id="modal-title">Выбор набора</h2>
+            <div id="modal-packages">
+                <!-- Кнопки пакетов будут вставлены сюда -->
+            </div>
+            <button id="modal-close-btn" class="modal-close">Отмена</button>
+        </div>
+    </div>
+    
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
